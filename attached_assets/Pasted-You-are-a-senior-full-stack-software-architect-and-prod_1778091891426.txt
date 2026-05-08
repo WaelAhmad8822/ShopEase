@@ -1,0 +1,268 @@
+You are a senior full-stack software architect and product engineer.
+
+Build a complete, production-like E-commerce system called “ShopEase” as a full-stack web application with both frontend and backend. The system must look modern, premium, scalable, and client-ready. Follow the requirements exactly, but keep the implementation practical, clean, and extensible.
+
+==================================================
+TECH STACK (MANDATORY RECOMMENDATION)
+==================================================
+
+Use a modern, industry-standard stack:
+
+Frontend:
+- Next.js (React framework)
+- TypeScript (strict mode)
+- Tailwind CSS for styling
+
+Backend:
+- Node.js with TypeScript
+- Prefer NestJS (or Express if simpler)
+- RESTful API architecture
+
+Database:
+- PostgreSQL (relational database)
+
+ORM:
+- Prisma ORM
+
+Authentication:
+- JWT-based authentication with role-based access control
+
+Other:
+- Zod or class-validator for validation
+- Environment variables for configuration
+
+IMPORTANT:
+- Use TypeScript across the entire project (frontend + backend)
+- Keep frontend and backend separated (monorepo or two apps)
+- Follow clean architecture and modular design
+
+==================================================
+PROJECT CONTEXT
+==================================================
+
+Actors in the system:
+1) Customer
+2) Business Owner / Seller
+3) System Administrator
+
+The system is based on an MVP scope where:
+- Core e-commerce functionality is required
+- Payment method is Cash on Delivery ONLY for MVP
+- System must be extendable for future features
+
+==================================================
+PRIMARY GOAL
+==================================================
+
+Create a real-world online store that:
+- Looks like a professional e-commerce platform
+- Works end-to-end
+- Is scalable and maintainable
+- Uses a real database
+- Is ready for deployment
+- Can be extended later
+
+==================================================
+CORE FEATURES (MVP)
+==================================================
+
+1) Customer Website
+
+Homepage:
+- Hero section
+- Featured products
+- Categories
+- Clean navigation
+
+Product Listing:
+- Image, name, price, description
+- Category filtering
+- Search functionality
+
+Product Details:
+- Image gallery
+- Full description
+- Price
+- Variations (size, color)
+- Quantity selector
+- Add to cart
+
+Cart:
+- Add/remove items
+- Update quantity
+- Dynamic total
+- Show variations
+
+Authentication:
+- Register / Login / Logout
+- Password hashing
+- Account page
+- Order history
+
+Checkout:
+- Name, phone, address
+- Order summary
+- Payment method: Cash on Delivery ONLY
+- Order confirmation page
+
+Orders:
+- Store in database
+- View order history
+- View order details
+- Show order status
+
+==================================================
+ORDER SYSTEM
+==================================================
+
+Implement order lifecycle:
+- Pending
+- Processing
+- Shipped
+- Delivered
+- Cancelled
+
+Store order status history in database.
+
+==================================================
+SELLER (BUSINESS OWNER) DASHBOARD
+==================================================
+
+- Manage products (CRUD)
+- Upload product images
+- Manage categories
+- Manage variations (size, color)
+- View orders
+- Update order status
+- Simple dashboard UI
+
+==================================================
+ADMIN DASHBOARD
+==================================================
+
+- Admin login
+- Role-based access control
+- Manage users
+- Manage products
+- Manage orders
+- View system data
+
+UI:
+- Sidebar navigation
+- Tables
+- Forms
+- Filters
+
+==================================================
+DATABASE DESIGN
+==================================================
+
+Use PostgreSQL with Prisma.
+
+Required tables:
+- users
+- roles
+- products
+- categories
+- product_images
+- product_variations
+- carts
+- cart_items
+- orders
+- order_items
+- order_status_history
+
+Use proper relations, indexes, and constraints.
+
+==================================================
+BUSINESS RULES
+==================================================
+
+- Only logged-in users can place orders
+- Only sellers/admins manage products
+- Orders must persist even if products are deleted
+- Validate all inputs
+- Handle errors gracefully
+- Keep system fully connected
+
+==================================================
+UI / UX REQUIREMENTS
+==================================================
+
+- Modern and premium design
+- Mobile responsive
+- Smooth animations
+- Clean spacing and typography
+- Professional e-commerce look
+- Consistent design system
+
+==================================================
+NON-FUNCTIONAL REQUIREMENTS
+==================================================
+
+- Secure authentication (hashed passwords)
+- Fast performance
+- Scalable architecture
+- Clean and maintainable code
+- Modular structure
+- Error logging
+- API validation
+- Separation of concerns
+
+==================================================
+SEED DATA
+==================================================
+
+- Sample users (customer, seller, admin)
+- Sample products (multiple categories)
+- Sample orders
+
+==================================================
+EXTENSIBILITY (FUTURE FEATURES)
+==================================================
+
+Structure the system so it can later support:
+- Online payments (Stripe, Paymob, etc.)
+- Arabic / English language support
+- Notifications (email/SMS)
+- Reviews and ratings
+- Returns and refunds
+- Wishlist
+- Discounts / coupons
+
+==================================================
+DEVELOPMENT OUTPUT REQUIREMENTS
+==================================================
+
+Generate:
+
+1) Project architecture overview
+2) Folder structure (frontend + backend)
+3) Database schema (Prisma)
+4) API routes
+5) Authentication system
+6) Role-based access control
+7) Frontend pages and components
+8) Backend modules
+9) Seed scripts
+10) Setup instructions
+11) Deployment instructions
+
+==================================================
+IMPORTANT RULES
+==================================================
+
+- Do NOT generate incomplete code
+- Do NOT skip core features
+- Do NOT mix roles
+- Do NOT ignore validation
+- Build like a real production system
+
+==================================================
+FINAL TARGET
+==================================================
+
+The result must be:
+- A real, deployable e-commerce platform
+- Clean, scalable, and professional
+- Suitable for portfolio or real client delivery

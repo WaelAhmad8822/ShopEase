@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "v_7vfkQ6ZQpVmynNQe_Iv"
+uri = "file://artifacts/shopease-mobile/assets/images/icon.png"
+type = "image"
+title = "shopease app icon"
